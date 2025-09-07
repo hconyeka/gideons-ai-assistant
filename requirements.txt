@@ -1,0 +1,4 @@
+llama-index==0.10.43
+llama-index-llms-ollama==0.1.4
+chromadb==0.4.24
+gradio==4.24.0

@@ -1,0 +1,60 @@
+#header .gr-image {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Keep other original stylings */
+body, * {
+  font-family: 'Segoe UI', 'sans-serif' !important;
+  font-size: 16px;
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+
+#sidebar {
+    min-width: 220px;
+    background-color: #1c1f2b;
+    padding: 12px;
+    transition: transform 0.3s ease-in-out;
+}
+
+#toggle-sidebar {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    width: 40px;
+    height: 40px;
+    z-index: 100;
+}
+
+body.hide-sidebar #sidebar {
+    transform: translateX(-110%);
+    min-width: 0 !important;
+    max-width: 0 !important;
+    width: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+    z-index: 99;
+    transition: all 0.3s;
+}
+
+body.hide-sidebar #sidebar > * {
+    display: none !important;
+}
+
+#sidebar.collapsed {
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: 0 !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    transition: all 0.3s;
+}
+
+#chatbot {
+    height: 450px;
+    overflow-y: auto;
+}
